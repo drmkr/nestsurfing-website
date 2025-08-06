@@ -1,0 +1,28 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 02 Aug 2025 17:47:33 at http://nestsurfing.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" http://nestsurfing.com/ -O1 "C:\My Web Sites\my projectdr" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+17:50:50	Error: 	"Not Found" (404) at link nestsurfing.com/cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js (from nestsurfing.com/)
+17:50:55	Error: 	"Not Found" (404) at link nestsurfing.com/maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css (from nestsurfing.com/)
+17:51:34	Warning: 	Retry after error -4 (Incorrect length (281543 Bytes, 387919 expected)) at link nestsurfing.com/images/Nestsurfing 25.jpg (from nestsurfing.com/)
+17:51:52	Warning: 	Retry after error -4 (Incorrect length (1196420 Bytes, 1301023 expected)) at link nestsurfing.com/p100000328/7920239592Guru nanak Dham Rameshwaram.jpg (from nestsurfing.com/)
+17:52:10	Error: 	"Not Found" (404) at link nestsurfing.com/images/celebrating.jpg (from nestsurfing.com/)
+17:53:23	Warning: 	file not stored in cache due to bogus state (broken size, expected 8484254 got 913601): nestsurfing.com/nnl_pps.ppsx
+17:53:23	Warning: 	Retry after error -4 (Incorrect length (913601 Bytes, 8484254 expected)) at link nestsurfing.com/nnl_pps.ppsx (from nestsurfing.com/viewdetails6a55.html?newscode=1168)
+17:53:23	Error: 	"Not Found" (404) at link nestsurfing.com/static.addtoany.com/menu/page.js (from nestsurfing.com/viewdetails6a55.html?newscode=1168)
+17:53:23	Error: 	"Not Found" (404) at link nestsurfing.com/www.sikhnet.com/files/styles/content-medium/public/scald/image/gurdwaras 24a6e.jpg?itok=MC9LYyJb (from nestsurfing.com/viewdetailsbe99.html?newscode=1166)
+17:55:37	Warning: 	file not stored in cache due to bogus state (broken size, expected 5954720 got 2321124): nestsurfing.com/p100000328/IMG_20210829_131051.jpg
+17:55:37	Warning: 	Retry after error -4 (Incorrect length (2321124 Bytes, 5954720 expected)) at link nestsurfing.com/p100000328/IMG_20210829_131051.jpg (from nestsurfing.com/sikhpilgrimage.html)
+17:56:42	Warning: 	file not stored in cache due to bogus state (broken size, expected 8484254 got 3363038): nestsurfing.com/nnl_pps.ppsx
+17:56:42	Warning: 	Retry after error -4 (Incorrect length (3363038 Bytes, 8484254 expected)) at link nestsurfing.com/nnl_pps.ppsx (from nestsurfing.com/viewdetails6a55.html?newscode=1168)
+17:58:30	Warning: 	file not stored in cache due to bogus state (broken size, expected 5954720 got 4513683): nestsurfing.com/p100000328/IMG_20210829_131051.jpg
+17:58:30	Warning: 	Retry after error -4 (Incorrect length (4513683 Bytes, 5954720 expected)) at link nestsurfing.com/p100000328/IMG_20210829_131051.jpg (from nestsurfing.com/sikhpilgrimage.html)
+17:59:44	Warning: 	file not stored in cache due to bogus state (broken size, expected 8484254 got 5427034): nestsurfing.com/nnl_pps.ppsx
+17:59:44	Error: 	"Incorrect length (5427034 Bytes, 8484254 expected)" (-4) after 2 retries at link nestsurfing.com/nnl_pps.ppsx (from nestsurfing.com/viewdetails6a55.html?newscode=1168)
+
+HTTrack Website Copier/3.49-2 mirror complete in 12 minutes 28 seconds : 144 links scanned, 131 files written (16030539 bytes overall) [19458515 bytes received at 26014 bytes/sec], 2756452 bytes transferred using HTTP compression in 80 files, ratio 25%, 3.2 requests per connection
+(6 errors, 11 warnings, 0 messages)
